@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # KOZUKAITYOU (おこづかい帳)
 
 iOS 向けのオフラインおこづかい帳アプリ。支出・収入の記録、月別グラフ、年間費目別集計をすべて端末内で完結する。
@@ -94,3 +96,7 @@ KOZUKAITYOU/
 ## ライセンス
 
 Copyright &copy; eightman 2005-2025. Furin-lab All rights reserved.
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
